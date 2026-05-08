@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "ခန့်ဖြိုး — Founder · Trainer · AI Marketer",
+    "description": "Cross Net, Genuine Fusion, Innerworks နဲ့ MiiN Cosmetics — Mandalay မှ digital ventures များ။",
+    "ogAlt": "ခန့်ဖြိုး portfolio"
+  },
+  "nav": {
+    "about": "အကြောင်း",
+    "ventures": "လုပ်ငန်းများ",
+    "services": "ဝန်ဆောင်မှု",
+    "stack": "Tech Stack",
+    "contact": "ဆက်သွယ်ရန်",
+    "switchTo": "EN"
+  },
+  "hero": {
+    "eyebrow": "Founder · Trainer · AI Marketer",
+    "name": "ခန့်ဖြိုး",
+    "tagline": "ပညာရေး၊ Software နဲ့ AI အသုံးချ Marketing — Myanmar digital economy ကို တိုးတက်အောင် ဆောက်နေပါတယ်။",
+    "ctaPrimary": "လုပ်ငန်းများကြည့်ရန်",
+    "ctaSecondary": "ဆက်သွယ်ရန်"
+  },
+  "about": {
+    "heading": "ကျွန်တော့်အကြောင်း",
+    "body": [
+      "ကျွန်တော် ခန့်ဖြိုးပါ — Mandalay အခြေစိုက် founder တစ်ယောက်အနေနဲ့ ပညာရေး၊ software နဲ့ AI marketing သုံးနေရာမှာ အလုပ်လုပ်နေပါတယ်။",
+      "လက်ရှိ ကိုင်တွယ်နေတဲ့ လုပ်ငန်း ၄ ခုလုံးက principle တစ်ခုတည်းမှာ အခြေပြုထားပါတယ် — ရှုပ်ထွေးတဲ့ technology ကို လူတိုင်း၊ business တိုင်းအတွက် နားလည်လွယ်အောင် ပြန်ပြုပြင်ပြီး အရည်အသွေးနဲ့ deliver လုပ်ဖို့။",
+      "နေ့စဉ်တာဝန်တွေထဲမှာ IT သင်ရိုးစဉ်ဆောက်တာ၊ client တွေအတွက် AI automation pipeline တွေ တည်ဆောက်တာ၊ custom software project တွေ၊ နဲ့ e-commerce beauty brand တစ်ခု စီမံတာတွေ ပါဝင်ပါတယ်။"
+    ]
+  },
+  "ventures": {
+    "heading": "လုပ်ငန်းများ",
+    "subheading": "ကိုယ်တိုင် တည်ထောင်ပြီး စီမံနေတဲ့ company ၄ ခု။",
+    "items": [
+      {
+        "id": "crossnet",
+        "name": "Cross Net",
+        "kind": "IT သင်တန်း",
+        "pitch": "Myanmar developer မျိုးဆက်သစ်တွေအတွက် career-focused IT နဲ့ software သင်တန်းများ။",
+        "url": ""
+      },
+      {
+        "id": "genuinefusion",
+        "name": "Genuine Fusion",
+        "kind": "Digital Marketing & AI Automation",
+        "pitch": "Performance marketing, NLP, AI automation — တိုင်းတာနိုင်တဲ့ growth ပေးတဲ့ brand တွေအတွက်။",
+        "url": ""
+      },
+      {
+        "id": "innerworks",
+        "name": "Innerworks",
+        "kind": "Software House",
+        "pitch": "SME နဲ့ enterprise တွေအတွက် custom software, internal tools, product engineering။",
+        "url": ""
+      },
+      {
+        "id": "miin",
+        "name": "MiiN Cosmetics",
+        "kind": "Beauty / E-commerce",
+        "pitch": "Myanmar customer တွေအတွက် curated cosmetics — modern beauty brand တစ်ခု။",
+        "url": ""
+      }
+    ]
+  },
+  "services": {
+    "heading": "လုပ်ပေးနိုင်တာတွေ",
+    "items": [
+      {
+        "title": "IT သင်တန်း",
+        "body": "Cross Net မှတဆင့် web development အခြေခံ ကနေ applied AI အထိ သင်ရိုးတွေ ဒီဇိုင်းဆွဲ၊ ပို့ချ။"
+      },
+      {
+        "title": "Digital Marketing & AI Automation",
+        "body": "Genuine Fusion မှတဆင့် paid media, NLP content system, end-to-end AI automation တွေ run။"
+      },
+      {
+        "title": "Custom Software",
+        "body": "Innerworks မှတဆင့် internal tools, dashboard, product feature တွေ ဒီဇိုင်းဆွဲ၊ deliver။"
+      },
+      {
+        "title": "Brand & E-commerce",
+        "body": "MiiN Cosmetics — sourcing, brand storytelling, နဲ့ DTC beauty business operation။"
+      }
+    ]
+  },
+  "stack": {
+    "heading": "Stack & Tools",
+    "items": [
+      "Next.js",
+      "TypeScript",
+      "Python",
+      "n8n",
+      "Meta Marketing API",
+      "Notion",
+      "Claude API",
+      "OpenAI",
+      "Tailwind CSS",
+      "Vercel",
+      "PostgreSQL",
+      "Supabase"
+    ]
+  },
+  "contact": {
+    "heading": "ပူးပေါင်းဆောင်ရွက်ကြပါစို့",
+    "body": "Partnership, training collaboration, AI automation project တွေ welcome ပါတယ်။",
+    "emailLabel": "Email",
+    "email": "khantphyo.myanmar@gmail.com"
+  },
+  "footer": {
+    "rights": "မူပိုင်ခွင့် ရယူထားပါသည်။",
+    "builtWith": "Next.js နဲ့ ဆောက်ထား · Vercel ပေါ် deploy"
+  }
+}

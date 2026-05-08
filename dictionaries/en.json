@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "Khant Phyo — Founder, Trainer, AI Marketer",
+    "description": "Building Cross Net, Genuine Fusion, Innerworks, and MiiN Cosmetics from Mandalay, Myanmar.",
+    "ogAlt": "Khant Phyo portfolio"
+  },
+  "nav": {
+    "about": "About",
+    "ventures": "Ventures",
+    "services": "Services",
+    "stack": "Stack",
+    "contact": "Contact",
+    "switchTo": "မြန်မာ"
+  },
+  "hero": {
+    "eyebrow": "Founder · Trainer · AI Marketer",
+    "name": "Khant Phyo",
+    "tagline": "I build companies that teach, automate, and grow Myanmar's digital economy.",
+    "ctaPrimary": "See my ventures",
+    "ctaSecondary": "Get in touch"
+  },
+  "about": {
+    "heading": "About",
+    "body": [
+      "I'm Khant Phyo — a Mandalay-based founder working at the intersection of education, software, and AI-powered marketing.",
+      "Across four ventures I run today, the throughline is the same: take complex technology, package it for real people and real businesses, and ship it with discipline.",
+      "My day-to-day spans IT curriculum design, AI automation pipelines for clients, custom software delivery, and operating an e-commerce beauty brand."
+    ]
+  },
+  "ventures": {
+    "heading": "Ventures",
+    "subheading": "Four companies I founded and operate.",
+    "items": [
+      {
+        "id": "crossnet",
+        "name": "Cross Net",
+        "kind": "IT Training",
+        "pitch": "Career-focused IT and software training for Myanmar's next generation of developers.",
+        "url": ""
+      },
+      {
+        "id": "genuinefusion",
+        "name": "Genuine Fusion",
+        "kind": "Digital Marketing & AI Automation",
+        "pitch": "Performance marketing, NLP, and AI automation for brands that want measurable growth.",
+        "url": ""
+      },
+      {
+        "id": "innerworks",
+        "name": "Innerworks",
+        "kind": "Software House",
+        "pitch": "Custom software, internal tools, and product engineering for SMEs and enterprises.",
+        "url": ""
+      },
+      {
+        "id": "miin",
+        "name": "MiiN Cosmetics",
+        "kind": "Beauty / E-commerce",
+        "pitch": "A modern beauty brand bringing curated cosmetics to Myanmar customers.",
+        "url": ""
+      }
+    ]
+  },
+  "services": {
+    "heading": "What I do",
+    "items": [
+      {
+        "title": "IT Training",
+        "body": "Design and lead IT courses — from beginner web development to applied AI — through Cross Net."
+      },
+      {
+        "title": "Digital Marketing & AI Automation",
+        "body": "Run paid media, NLP-powered content systems, and end-to-end AI automation through Genuine Fusion."
+      },
+      {
+        "title": "Custom Software",
+        "body": "Architect and ship internal tools, dashboards, and product features through Innerworks."
+      },
+      {
+        "title": "Brand & E-commerce",
+        "body": "Operate MiiN Cosmetics — sourcing, brand storytelling, and a working DTC beauty business."
+      }
+    ]
+  },
+  "stack": {
+    "heading": "Stack & tools",
+    "items": [
+      "Next.js",
+      "TypeScript",
+      "Python",
+      "n8n",
+      "Meta Marketing API",
+      "Notion",
+      "Claude API",
+      "OpenAI",
+      "Tailwind CSS",
+      "Vercel",
+      "PostgreSQL",
+      "Supabase"
+    ]
+  },
+  "contact": {
+    "heading": "Let's talk",
+    "body": "Open to partnerships, training collaborations, and AI automation projects.",
+    "emailLabel": "Email",
+    "email": "khantphyo.myanmar@gmail.com"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Next.js · Deployed on Vercel"
+  }
+}
